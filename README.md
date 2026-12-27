@@ -1,7 +1,7 @@
 # Caleb Holcomb — TYR Technical Consulting
 
 **Principal Systems Engineer & Independent Consultant** (`CALEB TR HOLCOMB d/b/a TYR`)  
-**NAICS:** `541512` (Computer Systems Design) · `541611` (Management Consulting)  
+**NAICS:** `541511` (Custom Computer Programming) · `541512` (Computer Systems Design) · `541519` (Other Computer Related Services)  
 **Delivery:** 100% Remote Digital Delivery & Northwest Alabama
 
 ---
