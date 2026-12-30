@@ -7,7 +7,7 @@
 ---
 
 ### Core Focus
-- **Zero-Lock-In Web & Email Security:** Hardened static storefronts (`$0/mo` hosting), SPF / DKIM / DMARC / DNSSEC armor, and Cloudflare Email Routing
+- **Zero-Lock-In Web & Email Security:** Hardened static storefronts (`$0/mo` hosting), SPF / DKIM / DMARC armor, and Microsoft 365 email security
 - **Systems & Virtualization Engineering:** Windows 11/Server internals, Fedora/Nobara Linux, Android `pKVM/AVF`, and bare-metal 3-2-1 encrypted backups
 - **Zero-Custody Audits & Governance:** Schedule C flat-grid ledgers, vendor/ISP dispute packets, and B2B procurement suites (`0-Day` raw data purge)
 
@@ -20,6 +20,6 @@
 
 ### Connect
 - **Storefront:** https://tyrprotocol.pro
-- **Interactive 3D Card:** https://tyrprotocol.pro/assets/3d_card.html
+- **Interactive 3D Card:** https://tyrprotocol.pro/card
 - **Email:** tyr@tyrprotocol.pro
-- **SMS / Phone:** (659) 666-9099 · (659) 257-8043
+- **SMS / Phone:** (659) 666-9099
